@@ -12,3 +12,6 @@ If Atom is installed via flatpak, use the following command instead:
 ```bash
 flatpak run --command=apm io.atom.Atom install SunderB/sb-atom-sonic-pi
 ```
+
+# Manual installation (latest development version)
+See [Development](https://github.com/SunderB/sb-atom-sonic-pi/wiki/Development) for instructions on running the development version of the package.
