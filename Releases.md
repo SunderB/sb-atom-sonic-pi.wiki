@@ -1,4 +1,6 @@
 # Releases
+### v0.2.x
+* [v0.2.0](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.2.0) - 7th July 2022
 ### v0.1.x
 * [v0.1.4](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.1.4) - 26th May 2022
 ---
