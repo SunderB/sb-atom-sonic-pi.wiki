@@ -1,31 +1,30 @@
 ## Running a development version
 ### Setting up a dev environment
 Note: this is just a rough guide
-1. Install the latest versions of [Sonic Pi](https://sonic-pi.net) and [Atom](https://atom.io)
-2. Make sure Atom's command line tools are enabled (so we can use the `apm` command)
-3. Install Git (and NodeJS?)
-4. Clone the repository, and switch to the `dev` branch
+1. Install the latest versions of [Sonic Pi](https://sonic-pi.net) and [Pulsar](https://pulsar-edit.dev)
+2. Install Git (and NodeJS?)
+3. Clone the repository, and switch to the `dev` branch
    ```bash
    git clone https://github.com/SunderB/sb-atom-sonic-pi
    cd sb-atom-sonic-pi
    git checkout dev
    ```
-5. Install package dependencies
+4. Install package dependencies
    ```bash
    # Assuming you're inside the sb-atom-sonic-pi folder
    npm install
    ```
-6. Link the package to Atom
+5. Link the package to Pulsar
    ```bash
    # Assuming you're inside the sb-atom-sonic-pi folder
-   apm link --dev . sb-atom-sonic-pi
+   pulsar -p link --dev . sb-atom-sonic-pi
    ```
 
-7. Start Atom and open the sb-atom-sonic-pi folder
+6. Start Pulsar and open the sb-atom-sonic-pi folder
 
-8. Open another Atom window in Dev Mode
+7. Open another Pulsar window in Dev Mode
    ```bash
-   atom --dev some/random/folder
+   pulsar --dev some/random/folder
    ```
 
 Et voila! You're running a development version of the package and are ready to hack at it if you want.
