@@ -1,7 +1,12 @@
 # Releases
 ### v0.2.x
+**for Sonic Pi v4.x**
+* [v0.2.3](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.2.3) - 26th December 2022 - First release to be compatible with Pulsar
+* [v0.2.2](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.2.2) - 2nd September 2022
+* [v0.2.1 (broken)](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.2.1) - 2nd September 2022
 * [v0.2.0](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.2.0) - 7th July 2022
 ### v0.1.x
+**for Sonic Pi v3.x**
 * [v0.1.4](https://github.com/SunderB/sb-atom-sonic-pi/releases/tag/v0.1.4) - 26th May 2022
 ---
 ## Releases before version number reset
