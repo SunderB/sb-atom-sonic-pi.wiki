@@ -33,6 +33,6 @@ Et voila! You're running a development version of the package and are ready to h
 Making changes to any Javascript code will not have an immediate effect - you need to reload the window that's in dev mode to test your changes. You (probably) should shutdown the Sonic Pi server before reloading.
 
 ## Branches
-Development is done on the `dev` branch. This is so that people can manually install the stable version (from the `main` branch) via apm if there's technical issues with publishing to atom.io.
+Development is done on the `dev` branch. This is so that people can manually install the stable version (from the `main` branch) if there's technical issues with publishing to the Pulsar package repo.
 
 Specific patches which may or may not be added are developed on `patch/*` branches.
