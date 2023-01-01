@@ -1,9 +1,6 @@
 # Standard Installation
 
 ## Pulsar
-| ⚠️ Note |
-| :--- |
-| The current published version is very out of date. Please use manual installation until this is fixed. |
 
 You can install published versions of the package via Pulsar's settings menu, under the Packages tab. See [Pulsar's documentation](https://pulsar-edit.dev/docs/launch-manual/sections/using-pulsar/#pulsar-packages) for more details on installing packages.
 
